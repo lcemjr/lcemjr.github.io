@@ -39,14 +39,14 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 |---|---|
 | 의견 종류(기능 요청 · 버그 · 기타), 의견 내용 | 필수 (보내기를 누른 경우) |
 | 답변 받을 이메일 주소 | 선택 |
-| 앱 버전, Android 버전, 기기 모델명 | 선택 ("앱 버전 · 기기 정보 함께 보내기"를 체크한 경우, 보내기 전 화면에 그대로 표시) |
+| 앱 버전, Android 버전, 기기 모델명 | 선택 ("앱 버전 · 기기 정보 함께 보내기"가 처음에 체크되어 있으며, 체크를 풀면 보내지 않음. 보내기 전 화면에 그대로 표시) |
 
-의견은 Google 폼으로 전송되어 개발자의 Google 스프레드시트에 저장됩니다.
+의견은 Google 폼으로 전송되어 개발자의 Google 스프레드시트에 저장됩니다. 앱에서 보내지 못하면 입력한 내용을 채운 Google 폼을 브라우저로 엽니다.
 
 ### 2-2. 기기 안에서만 처리하고 밖으로 보내지 않는 정보
 | 항목 | 쓰는 곳 |
 |---|---|
-| 화면 앞에 있는 앱의 패키지 이름 (사용 정보 접근 권한) | 지정한 게임이 켜질 때 타이머 자동 표시, 다른 앱으로 나갔을 때 아이콘 반투명 · 숨김, 타이머별 "보이는 앱" |
+| 화면 앞에 있는 앱의 패키지 이름, 최근 14일 동안 앱을 마지막으로 쓴 때 (사용 정보 접근 권한) | 지정한 게임이 켜질 때 타이머 자동 표시, 다른 앱으로 나갔을 때 아이콘 반투명 · 숨김, 타이머별 "보이는 앱". 마지막으로 쓴 때는 앱 선택 화면을 최근 사용순으로 늘어놓는 데만 쓰고 저장하지 않음 |
 | 설치된 앱 목록 (런처에 보이는 앱) | 자동 실행 앱 · 보이는 앱 선택 화면 |
 | 타이머 · 그룹 · 닉네임 · 앱 설정, 실행 중 타이머 | 앱 동작 |
 | 타이머에 지정한 사진 (사용자가 Android 사진 선택기로 고른 사진만, 권한 없음) | 메뉴 버튼 · 아이콘에 표시. 고른 부분만 작게 줄인 사본을 앱 안에 저장하고 원본 사진에는 접근하지 않음 |
@@ -54,8 +54,9 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 ### 2-3. 제3자 서비스가 처리하는 정보
 | 서비스 | 처리하는 정보 | 개발자가 받는 것 |
 |---|---|---|
-| Google AdMob (광고) | 광고 ID, IP 주소, 기기 · 앱 정보, 광고 상호작용 등 | 없음 (집계 수익 보고서만) |
+| Google AdMob (광고) | 광고 ID, IP 주소, 기기 · 앱 정보, 광고 상호작용, 광고 동의 선택 등 | 없음 (집계 수익 보고서만) |
 | Google Play 결제 (후원) | 결제 수단, 구매 기록 | 구매한 후원 상품 종류 · 구매 확인 정보 (이름 · 결제 수단은 받지 않음) |
+| Google Play 인앱 업데이트 · 리뷰 요청 | 새 버전 확인 · 내려받기, 별점 · 리뷰 창 (기기의 Play 스토어가 처리) | 없음 (Play 스토어에 공개된 리뷰만 볼 수 있음) |
 | Google 폼 · 스프레드시트 (의견 보내기) | 2-1 항목, 전송 시 Google이 수집하는 접속 정보 | 2-1 항목 |
 
 각 서비스의 처리 방식은 [Google 개인정보처리방침](https://policies.google.com/privacy)을 따릅니다.
@@ -92,10 +93,12 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 |---|---|---|
 | 다른 앱 위에 표시 | 게임 위에 타이머 아이콘을 띄우기 위해 | 앱의 핵심 기능을 쓸 수 없음 |
 | 알림 | 타이머 종료 알림, 실행 중 표시 | 종료 알림이 오지 않음 |
-| 사용 정보 접근 | 앞 화면 앱 확인 (2-2) — 기기 밖으로 보내지 않음 | 자동 실행 · 앱별 표시 기능만 꺼지고 나머지는 동작 |
+| 사용 정보 접근 | 앞 화면 앱 확인, 앱 선택 화면의 최근 사용순 정렬 (2-2) — 기기 밖으로 보내지 않음 | 자동 실행 · 앱별 표시 기능만 꺼지고 나머지는 동작 |
 | 정확한 알람 | 화면이 꺼져 있어도 정확한 시각에 타이머 종료 | — |
 | 전체 화면 알림 | 설정에서 '전체 화면'을 고른 경우에만, 잠금화면에서 끝난 타이머를 전체 화면으로 알림 | 일반 알림으로 표시 |
-| 인터넷 | 의견 보내기, 광고, 결제 | — |
+| 포그라운드 서비스 · 부팅 후 실행 | 아이콘과 실행 중인 타이머 유지, 다시 켠 뒤 자동 실행 · 타이머 복원 | — |
+| 진동 | 타이머 종료 진동 | — |
+| 인터넷 · 네트워크 상태 · 광고 ID · Google Play 결제 (일부는 광고 · 결제 라이브러리가 추가) | 의견 보내기, 광고 · 광고 동의, 결제 | — |
 
 ## 7. 이용자의 권리와 행사 방법
 
@@ -127,11 +130,12 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 
 ## 12. 처리방침의 변경
 
-이 처리방침은 **2026년 10월 23일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
+이 처리방침은 **2026-MM-DD**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
 
 - 2026-10-23 최초 시행
 - 2026-11-10 타이머 사진(기기 안에만 저장) · Android 백업 안내 추가
 - 2026-11-14 권한 표에 전체 화면 알림 추가
+- 2026-MM-DD 앱 선택 화면의 최근 사용순 정렬, 의견 보내기 세부, 인앱 업데이트 · 리뷰 요청, 나머지 권한 설명 추가 (앱 동작은 그대로)
 
 ---
 
@@ -163,14 +167,14 @@ This policy explains how LCEMJR ("the developer") handles information in the Flo
 |---|---|
 | Feedback type (feature request, bug, other) and message | Required (when you tap Send) |
 | Email address for a reply | Optional |
-| App version, Android version, device model | Optional (only if you check "Include app version and device info"; shown on screen before sending) |
+| App version, Android version, device model | Optional ("Include app version and device info" is checked at first; uncheck it to leave this out. Shown on screen before sending) |
 
-Feedback is submitted through Google Forms and stored in the developer's Google Sheets.
+Feedback is submitted through Google Forms and stored in the developer's Google Sheets. If the app cannot send it, the app opens the Google Form in your browser with your text filled in.
 
 ### 2-2. Information processed on your device only
 | Item | Used for |
 |---|---|
-| Package name of the foreground app (Usage access permission) | Showing the timer automatically when a chosen game starts, dimming or hiding the icon in other apps, per-timer "visible apps" |
+| Package name of the foreground app, and when apps were last used in the past 14 days (Usage access permission) | Showing the timer automatically when a chosen game starts, dimming or hiding the icon in other apps, per-timer "visible apps". Last-used times are used only to sort the app picker by recent use and are not stored |
 | List of installed apps (apps shown in the launcher) | Choosing auto-start apps and visible apps |
 | Timers, groups, nicknames, settings, running timers | Running the app |
 | Photos you set on a timer (only photos you pick in the Android photo picker; no permission) | Shown on menu buttons and the icon. The app keeps a small copy of the part you chose and does not access your other photos |
@@ -178,8 +182,9 @@ Feedback is submitted through Google Forms and stored in the developer's Google 
 ### 2-3. Information processed by third-party services
 | Service | Information | What the developer receives |
 |---|---|---|
-| Google AdMob (ads) | Advertising ID, IP address, device and app information, ad interactions | Nothing (aggregated revenue reports only) |
+| Google AdMob (ads) | Advertising ID, IP address, device and app information, ad interactions, consent choices | Nothing (aggregated revenue reports only) |
 | Google Play Billing (tips) | Payment method, purchase history | Which tip product was purchased and purchase verification data (no name or payment details) |
+| Google Play in-app updates and review prompts | Checking for and downloading new versions, the rating and review dialog (handled by the Play Store on your device) | Nothing (only reviews that are public on the Play Store) |
 | Google Forms / Sheets (feedback) | Items in 2-1 and connection data collected by Google | Items in 2-1 |
 
 See the [Google Privacy Policy](https://policies.google.com/privacy) for how these services handle data.
@@ -207,10 +212,12 @@ The developer does not sell or share your personal information with third partie
 |---|---|---|
 | Display over other apps | To show the timer icon over games | Core features unavailable |
 | Notifications | Timer finished alerts and ongoing status | No finish alerts |
-| Usage access | To know the foreground app (2-2) — never leaves your device | Only auto-start and per-app visibility are disabled |
+| Usage access | To know the foreground app and sort the app picker by recent use (2-2) — never leaves your device | Only auto-start and per-app visibility are disabled |
 | Exact alarms | To finish timers on time even when the screen is off | — |
 | Full-screen notifications | Only if you choose "Full screen" in settings: to show a finished timer full screen on the lock screen | Shown as a normal notification |
-| Internet | Feedback, ads, payments | — |
+| Foreground service, run at startup | Keeping the icon and running timers alive; restoring auto-start and timers after a restart | — |
+| Vibration | Vibration when a timer finishes | — |
+| Internet, network state, advertising ID, Google Play Billing (some added by the ads and billing libraries) | Feedback, ads and ad consent, payments | — |
 
 ## 7. Your rights
 
@@ -226,7 +233,8 @@ LCEMJR (Privacy officer: Maro Cheon) — lcemjr.apps@gmail.com
 
 ## 10. Changes
 
-This policy is effective from **October 23, 2026**. Changes will be posted on this page with a new effective date.
+This policy is effective from **2026-MM-DD**. Changes will be posted on this page with a new effective date.
 
 - 2026-11-10: added timer photos (stored on the device only) and a note on Android backup
 - 2026-11-14: added full-screen notifications to the permissions table
+- 2026-MM-DD: added sorting by recent use in the app picker, feedback details, in-app updates and review prompts, and the remaining permissions (no change in app behavior)
