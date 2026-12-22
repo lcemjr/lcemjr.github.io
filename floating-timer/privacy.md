@@ -35,6 +35,7 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 ## 2. 처리하는 개인정보 항목
 
 ### 2-1. 개발자가 받는 정보 — "의견 보내기"를 사용한 경우만
+
 | 항목 | 필수 · 선택 |
 |---|---|
 | 의견 종류(기능 요청 · 버그 · 기타), 의견 내용 | 필수 (보내기를 누른 경우) |
@@ -44,6 +45,7 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 의견은 Google 폼으로 전송되어 개발자의 Google 스프레드시트에 저장됩니다. 앱에서 보내지 못하면 입력한 내용을 채운 Google 폼을 브라우저로 엽니다.
 
 ### 2-2. 기기 안에서만 처리하고 밖으로 보내지 않는 정보
+
 | 항목 | 쓰는 곳 |
 |---|---|
 | 화면 앞에 있는 앱의 패키지 이름, 최근 14일 동안 앱을 마지막으로 쓴 때 (사용 정보 접근 권한) | 지정한 게임이 켜질 때 타이머 자동 표시, 다른 앱으로 나갔을 때 아이콘 반투명 · 숨김, 타이머별 "보이는 앱". 마지막으로 쓴 때는 앱 선택 화면을 최근 사용순으로 늘어놓는 데만 쓰고 저장하지 않음 |
@@ -52,6 +54,7 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 | 타이머에 지정한 사진 (사용자가 Android 사진 선택기로 고른 사진만, 권한 없음) | 메뉴 버튼 · 아이콘에 표시. 고른 부분만 작게 줄인 사본을 앱 안에 저장하고 원본 사진에는 접근하지 않음 |
 
 ### 2-3. 제3자 서비스가 처리하는 정보
+
 | 서비스 | 처리하는 정보 | 개발자가 받는 것 |
 |---|---|---|
 | Google AdMob (광고) | 광고 ID, IP 주소, 기기 · 앱 정보, 광고 상호작용, 광고 동의 선택 등 | 없음 (집계 수익 보고서만) |
@@ -163,6 +166,7 @@ This policy explains how LCEMJR ("the developer") handles information in the Flo
 ## 2. Information we process
 
 ### 2-1. Information the developer receives — only when you use "Send feedback"
+
 | Item | Required / optional |
 |---|---|
 | Feedback type (feature request, bug, other) and message | Required (when you tap Send) |
@@ -172,6 +176,7 @@ This policy explains how LCEMJR ("the developer") handles information in the Flo
 Feedback is submitted through Google Forms and stored in the developer's Google Sheets. If the app cannot send it, the app opens the Google Form in your browser with your text filled in.
 
 ### 2-2. Information processed on your device only
+
 | Item | Used for |
 |---|---|
 | Package name of the foreground app, and when apps were last used in the past 14 days (Usage access permission) | Showing the timer automatically when a chosen game starts, dimming or hiding the icon in other apps, per-timer "visible apps". Last-used times are used only to sort the app picker by recent use and are not stored |
@@ -180,6 +185,7 @@ Feedback is submitted through Google Forms and stored in the developer's Google 
 | Photos you set on a timer (only photos you pick in the Android photo picker; no permission) | Shown on menu buttons and the icon. The app keeps a small copy of the part you chose and does not access your other photos |
 
 ### 2-3. Information processed by third-party services
+
 | Service | Information | What the developer receives |
 |---|---|---|
 | Google AdMob (ads) | Advertising ID, IP address, device and app information, ad interactions, consent choices | Nothing (aggregated revenue reports only) |
