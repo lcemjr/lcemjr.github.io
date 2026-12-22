@@ -130,12 +130,12 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 
 ## 12. 처리방침의 변경
 
-이 처리방침은 **2026-MM-DD**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
+이 처리방침은 **2026년 12월 22일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
 
 - 2026-10-23 최초 시행
 - 2026-11-10 타이머 사진(기기 안에만 저장) · Android 백업 안내 추가
 - 2026-11-14 권한 표에 전체 화면 알림 추가
-- 2026-MM-DD 앱 선택 화면의 최근 사용순 정렬, 의견 보내기 세부, 인앱 업데이트 · 리뷰 요청, 나머지 권한 설명 추가 (앱 동작은 그대로)
+- 2026-12-22 앱 선택 화면의 최근 사용순 정렬, 의견 보내기 세부, 인앱 업데이트 · 리뷰 요청, 나머지 권한 설명 추가 (앱 동작은 그대로)
 
 ---
 
@@ -233,8 +233,8 @@ LCEMJR (Privacy officer: Maro Cheon) — lcemjr.apps@gmail.com
 
 ## 10. Changes
 
-This policy is effective from **2026-MM-DD**. Changes will be posted on this page with a new effective date.
+This policy is effective from **December 22, 2026**. Changes will be posted on this page with a new effective date.
 
 - 2026-11-10: added timer photos (stored on the device only) and a note on Android backup
 - 2026-11-14: added full-screen notifications to the permissions table
-- 2026-MM-DD: added sorting by recent use in the app picker, feedback details, in-app updates and review prompts, and the remaining permissions (no change in app behavior)
+- 2026-12-22: added sorting by recent use in the app picker, feedback details, in-app updates and review prompts, and the remaining permissions (no change in app behavior)

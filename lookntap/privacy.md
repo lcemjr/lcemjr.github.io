@@ -29,7 +29,7 @@ permalink: /lookntap/privacy/
 LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의 개인정보를 「개인정보 보호법」에 따라 처리하며, 다음과 같이 처리방침을 공개합니다.
 
 **요약**
-- 앱은 회원가입이 없습니다. 앱이 화면에서 본 내용과 레시피 · 실행 기록은 **기기 밖으로 나가지 않고, 광고 · 분석에 쓰지 않습니다.** 예외는 사용자가 `공유하기`를 누르고 확인해서 올린 레시피와 직접 쓴 후기뿐이며, 이것은 누구나 볼 수 있게 공개됩니다(2-1).
+- 앱은 회원가입이 없습니다. 앱이 화면에서 본 내용과 레시피 · 실행 기록은 **기기 밖으로 나가지 않고, 광고 · 분석에 쓰지 않습니다.** 예외는 사용자가 `공유하기`로 올린 레시피와 직접 쓴 후기뿐이며, 이것은 누구나 볼 수 있게 공개됩니다(2-1).
 - 앱은 접근성 서비스로 화면의 글자 · 버튼 정보와 화면 사진을 봅니다. 이것은 **사용자가 화면 위 조작 패널을 띄워 둔 동안에만**(녹화 · 보정 · 실행 · 시작할 레시피 고르기), 사용자가 녹화한 탭을 다시 누르기 위해서만 씁니다. 패널을 닫으면 화면을 읽지 않습니다. 녹화 중에는 화면 터치를 받아 누른 자리를 기억한 뒤 앱에 그대로 전달합니다. 녹화 뒤 확인(천천히 실행) 중에는 잘못 눌리지 않게 화면 터치를 잠시 막으며, 이 터치는 기록하지 않습니다.
 - 레시피 · 버튼 사진 · 실행 기록은 **기기 안에만** 저장됩니다(공유하기로 올린 레시피는 공유 서버에도 저장). 녹화한 화면 사진은 고칠 때 쓰려고 레시피를 저장하기 전까지만 두고 지웁니다. 비밀번호 칸의 내용은 저장하지 않습니다.
 - 앱 홈 화면 아래의 배너 광고는 Google AdMob이 표시하며, 광고 ID 등은 Google이 처리합니다. 광고는 앱 화면에만 있고, 다른 앱 위에 뜨는 패널에는 없습니다.
@@ -44,7 +44,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 | 실행 기록 | 실패한 단계를 사용자가 확인하고 고칠 수 있게 그 순간의 화면 정보를 남기기 |
 | 광고 표시 | 앱 홈 화면 하단 배너 광고 표시 (Google AdMob) |
 | 후원 처리 | 인앱 후원 결제 확인 및 후원자 광고 제거 (Google Play 결제, 후원 기능을 제공하는 경우) |
-| 레시피 공유 | 사용자가 `공유하기`를 누르고 직접 확인한 레시피를 공유 목록에 올리고, 다른 사용자가 받아 쓰게 하기 · 신고 처리 |
+| 레시피 공유 | 사용자가 `공유하기`를 누르고 확인 화면을 거쳐 올린 레시피를 공유 목록에 올리고, 다른 사용자가 받아 쓰게 하기 · 신고 처리 |
 
 ## 2. 처리하는 개인정보 항목
 
@@ -56,7 +56,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 | 항목 | 언제 | 쓰는 곳 · 보관 |
 |---|---|---|
-| 올린 레시피 묶음 — 레시피 이름 · 쓰는 법(직접 쓴 글) · 단계 · 버튼과 주변 글자 · 버튼 사진 · 값 · 녹화할 때 입력한 글자, 녹화에 나온 앱의 이름 · 패키지 · 버전, 룩앤탭 버전 · 화면 크기, 올린 때. 레시피가 부르는 다른 레시피도 함께 | `공유하기` → 확인 화면에서 **글자와 사진을 전부 보고** `올리기`를 눌렀을 때만. 레시피 안의 전화번호 · 이메일 · 주민등록번호 · 카드 · 긴 숫자는 자동으로 가리고, 사용자가 더 가리거나 사진을 뺄 수 있음. **직접 쓴 '쓰는 법'은 자동으로 가리지 않으니** 개인정보를 적지 말 것. 녹화 화면 사진 · 실행 기록 · 비밀번호는 보내지 않음 | 누구나 받을 수 있게 공개. 올린 사람이 지우거나 운영자가 신고로 지울 때까지 |
+| 올린 레시피 묶음 — 레시피 이름 · 쓰는 법(직접 쓴 글) · 단계 · 버튼과 주변 글자 · 버튼 사진 · 값 · 녹화할 때 입력한 글자 · 앱을 열었을 때 첫 화면에 보인 글자, 녹화에 나온 앱의 이름 · 패키지 · 버전, 룩앤탭 버전 · 화면 크기, 올린 때. 레시피가 부르는 다른 레시피도 함께 | `공유하기` → 확인 화면에서 글자와 사진을 보고 `올리기`를 눌렀을 때만. 전화번호 · 이메일 · 주민등록번호 · 카드 · 긴 숫자는 자동으로 가리고, 사용자가 더 가리거나 사진을 뺄 수 있음. **확인 화면에 나오지 않지만 함께 올라가는 것**: ① '앱 열기' 단계가 기억한, 앱을 열었을 때 첫 화면의 글자(자동으로 가리지도 않음) ② 40자가 넘는 글자의 뒷부분 ③ 함께 올라가는 다른 레시피의 이름. 첫 화면에 이름 · 연락처 같은 개인정보가 보이는 앱을 여는 레시피는 올리지 말 것. **직접 쓴 '쓰는 법'은 자동으로 가리지 않으니** 개인정보를 적지 말 것. 녹화 화면 사진 · 실행 기록 · 비밀번호는 보내지 않음 | 누구나 받을 수 있게 공개. 올린 사람이 지우거나 운영자가 신고로 지울 때까지 |
 | 익명 사용자 ID (Firebase 익명 로그인 — 이름 · 이메일 · 전화번호 없음) | 처음 올리거나 · 받거나 · 후기를 쓰거나 · 신고할 때 | 내가 올린 것만 지울 수 있게. 올린 레시피 · 후기 · 신고와 함께 저장. **올린 레시피 · 후기에 붙은 ID는 공개 정보에 포함됨** (이름 등과 연결되지 않는 임의의 값) |
 | 접속 정보 (IP 주소 · 기기 종류를 나타내는 user agent) — Firebase 인증이 처리 | 익명 로그인할 때 | 보안 · 악용 방지. Google이 IP 주소를 몇 주 동안 보관 |
 | 후기 (별점 1~5 · 직접 쓴 글 300자 이내 · 쓴 때) | 받은 레시피에 `후기 쓰기`를 눌렀을 때만 | 누구나 볼 수 있게 공개 (앱 화면에는 익명 ID 앞 4자만 '사용자 abcd'로 표시). 자동으로 가리지 않으니 개인정보를 적지 말 것. 쓴 사람이 지우거나 운영자가 신고로 지울 때까지 |
@@ -117,7 +117,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 | Google LLC (ML Kit) | 미국 등 | 2-3 글자 인식 항목 (화면 사진 · 글자 제외) | 진단 · 사용 통계 | 글자 인식을 쓸 때 네트워크(HTTPS)로 전송 | Google 정책에 따름 |
 | Google LLC (Firebase — 처리 위탁: 공유 서버 운영) | 대한민국(서울 리전 asia-northeast3) · 인증은 미국 | 2-1 공유 항목 | 레시피 공유 · 익명 로그인 | 올리기 · 받기 · 후기 쓰기 · 신고할 때 네트워크(HTTPS)로 전송 | 3절 |
 
-공유를 누르고 직접 확인한 레시피와 직접 쓴 후기 외의 화면 내용 · 레시피 · 실행 기록은 이전하지 않습니다. 광고 개인정보는 5절 방법으로 제한할 수 있습니다. Android 백업은 사용자 본인의 Google 계정에 저장되며 2-3의 앱 설정만 포함합니다.
+사용자가 공유하기로 올린 레시피와 직접 쓴 후기 외의 화면 내용 · 레시피 · 실행 기록은 이전하지 않습니다. 광고 개인정보는 5절 방법으로 제한할 수 있습니다. Android 백업은 사용자 본인의 Google 계정에 저장되며 2-3의 앱 설정만 포함합니다.
 
 ## 5. 광고 ID 등 자동 수집 장치와 거부 방법
 
@@ -137,7 +137,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 | 인터넷 · 네트워크 상태 · 광고 ID (광고 SDK가 추가) | 배너 광고 · 광고 동의 · 결제 · 글자 인식 모델 · 레시피 공유 | — |
 | Google Play 결제 (결제 라이브러리가 추가) | 후원 상품 구매 · 구매 확인 | 후원만 할 수 없음 (나머지 기능은 됨) |
 
-인터넷은 광고 · 결제 · 글자 인식 모델 내려받기와 그 진단 정보, 레시피 공유(목록 보기 · 올리기 · 받기 · 후기 · 신고)에만 씁니다. 화면 내용 · 레시피는 사용자가 공유하기로 확인해서 올린 것 외에는 보내지 않습니다. 접근성 서비스는 언제든 Android 설정 > 접근성에서 끌 수 있습니다. 설정에서 '흔들어 멈추기'를 켜면 녹화 · 보정 · 실행 중에만 움직임 센서 값을 기기 안에서 읽고 저장하지 않습니다(따로 권한 없음). 실행 중에는 기기가 뜨거워지지 않게 배터리 온도 · 잔량 · 충전 여부를 기기 안에서 읽어 찾는 간격을 늘리거나 멈추며, 저장하거나 보내지 않습니다.
+인터넷은 광고 · 결제 · 글자 인식 모델 내려받기와 그 진단 정보, 레시피 공유(목록 보기 · 올리기 · 받기 · 후기 · 신고)에만 씁니다. 화면 내용 · 레시피는 사용자가 공유하기로 올린 것 외에는 보내지 않습니다. 접근성 서비스는 언제든 Android 설정 > 접근성에서 끌 수 있습니다. 설정에서 '흔들어 멈추기'를 켜면 녹화 · 보정 · 실행 중에만 움직임 센서 값을 기기 안에서 읽고 저장하지 않습니다(따로 권한 없음). 실행 중에는 기기가 뜨거워지지 않게 배터리 온도 · 잔량 · 충전 여부를 기기 안에서 읽어 찾는 간격을 늘리거나 멈추며, 저장하거나 보내지 않습니다.
 
 ## 7. 이용자의 권리와 행사 방법
 
@@ -146,7 +146,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 ## 8. 안전성 확보 조치
 
 - 모든 정보는 다른 앱이 읽을 수 없는 앱 전용 저장소에 저장됩니다.
-- 화면 내용 · 레시피 · 실행 기록은 네트워크로 보내지 않고 광고 요청에도 넣지 않습니다. 예외는 사용자가 확인 화면에서 직접 보고 올린 공유 레시피와 직접 쓴 후기뿐이며 HTTPS로 보냅니다.
+- 화면 내용 · 레시피 · 실행 기록은 네트워크로 보내지 않고 광고 요청에도 넣지 않습니다. 예외는 사용자가 공유하기로 올린 레시피와 직접 쓴 후기뿐이며 HTTPS로 보냅니다.
 - 접근성 서비스가 켜져 있어도 사용자가 패널을 띄우지 않으면 화면을 읽지 않고, 앱 안 공개 · 동의 전에는 아무것도 읽지 않습니다.
 
 ## 9. 아동의 개인정보
@@ -170,12 +170,12 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 ## 12. 처리방침의 변경
 
-이 처리방침은 **2026-MM-DD**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
+이 처리방침은 **2026년 12월 22일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
 
 - 2026-11-03 최초 시행
 - 2026-11-23 레시피 공유(공유 서버 · 익명 로그인 · 신고) 추가
 - 2026-11-24 공유 레시피 후기(별점 · 글) 추가
-- 2026-MM-DD 공유 때 보내는 정보(입력한 글자 · 앱 버전 · 접속 정보)와 공개 범위 · 보관 · 삭제 방법을 자세히 적고, 공유와 맞지 않던 문장을 고침 (앱 동작은 그대로)
+- 2026-12-22 공유 때 보내는 정보(입력한 글자 · 앱 버전 · 접속 정보)와 공개 범위 · 보관 · 삭제 방법을 자세히 적고, 공유와 맞지 않던 문장을 고침 (앱 동작은 그대로)
 
 ---
 
@@ -186,7 +186,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 This policy explains how LCEMJR ("the developer") handles information in the Look n Tap app ("the app").
 
 **Summary**
-- There is no sign-up. What the app reads on screen, your recipes and run history **never leave your device and are not used for ads or analytics.** The only exceptions are recipes you review and upload with Share and reviews you write, which are public (2-1).
+- There is no sign-up. What the app reads on screen, your recipes and run history **never leave your device and are not used for ads or analytics.** The only exceptions are recipes you upload with Share and reviews you write, which are public (2-1).
 - The app uses an accessibility service to read on-screen text, button information and screenshots — **only while you keep the floating control panel open** (recording, calibrating, running, or choosing a recipe to start), and only to tap again the buttons you recorded. When the panel is closed, the app does not read the screen. While recording, it receives your touches to remember where you tapped and passes them on to the app. While checking a new recipe (slow replay), it briefly blocks touches so nothing is tapped by accident; these touches are not recorded.
 - Recipes, button images and run history are stored **only on your device** (recipes you share are also stored on the sharing server). Recorded screenshots are kept only until you save the recipe, for fixing steps, then deleted. Password fields are never stored.
 - The banner ad at the bottom of the app's home screen is served by Google AdMob, which processes data such as the advertising ID. Ads appear only in the app's own screens, never in the floating panel over other apps.
@@ -212,7 +212,7 @@ The app has no sign-up, feedback upload, analytics or crash reporting. From the 
 
 | Item | When | Used for / kept |
 |---|---|---|
-| The shared recipe bundle — name, how-to note you write, steps, button and surrounding text, button images, values, text you typed while recording, the name, package and version of apps in the recording, Look n Tap version, screen size and upload time. Other recipes it calls are included | Only when you tap Share, **review all its text and images**, and tap Upload. Phone numbers, emails, resident registration and card numbers and long numbers inside the recipe are hidden automatically; you can hide more text or leave images out. **The how-to note you write is not hidden automatically**, so do not put personal information in it. Recorded screenshots, run history and passwords are never sent | Public so anyone can download it. Kept until you delete it or the operator removes it after a report |
+| The shared recipe bundle — name, how-to note you write, steps, button and surrounding text, button images, values, text you typed while recording, text visible on an app's first screen when it was opened, the name, package and version of apps in the recording, Look n Tap version, screen size and upload time. Other recipes it calls are included | Only when you tap Share, look over the text and images on the review screen, and tap Upload. Phone numbers, emails, resident registration and card numbers and long numbers are hidden automatically; you can hide more text or leave images out. **Uploaded but not shown on the review screen**: (1) text on an app's first screen, remembered by an "open app" step (not hidden automatically either), (2) the part of any text beyond 40 characters, (3) the names of other recipes included. Do not share a recipe that opens an app whose first screen shows personal information such as names or contact details. **The how-to note you write is not hidden automatically**, so do not put personal information in it. Recorded screenshots, run history and passwords are never sent | Public so anyone can download it. Kept until you delete it or the operator removes it after a report |
 | Anonymous user ID (Firebase anonymous sign-in — no name, email or phone) | When you first upload, download, review or report | Letting you delete only your own uploads. Stored with your shared recipes, reviews and reports. **The ID attached to shared recipes and reviews is part of the public data** (a random value not linked to your name) |
 | Connection data (IP address, user agent) — processed by Firebase Authentication | When signing in anonymously | Security and abuse prevention. Google keeps IP addresses for a few weeks |
 | Reviews (1–5 stars, a note you write of up to 300 characters, time) | Only when you tap Write a review on a recipe you downloaded | Public (the app shows "User abcd" — the first 4 characters of the anonymous ID). Not hidden automatically, so do not include personal information. Kept until you delete it or the operator removes it after a report |
@@ -264,7 +264,7 @@ See the [Google Privacy Policy](https://policies.google.com/privacy) for how the
 
 ## 4. Processors and international transfers
 
-The developer does not sell or share your personal information with third parties. Google LLC processes data for ads (AdMob), payments (Play Billing) and text recognition diagnostics (ML Kit), which may involve transfer to the United States and other countries where Google operates data centers. For recipe sharing, Google Firebase (as our processor) stores shared recipes, reviews and reports in Seoul, Korea (asia-northeast3); sign-in is processed in the United States. Apart from recipes you review and share yourself and reviews you write, on-screen content, recipes and run history are never transferred. Android backup is stored in your own Google account and contains only the app settings in 2-3.
+The developer does not sell or share your personal information with third parties. Google LLC processes data for ads (AdMob), payments (Play Billing) and text recognition diagnostics (ML Kit), which may involve transfer to the United States and other countries where Google operates data centers. For recipe sharing, Google Firebase (as our processor) stores shared recipes, reviews and reports in Seoul, Korea (asia-northeast3); sign-in is processed in the United States. Apart from recipes you upload with Share and reviews you write, on-screen content, recipes and run history are never transferred. Android backup is stored in your own Google account and contains only the app settings in 2-3.
 
 ## 5. Advertising ID and your choices
 
@@ -284,7 +284,7 @@ The developer does not sell or share your personal information with third partie
 | Internet, network state, advertising ID (added by the ads SDK) | Banner ads, ad consent, payments, text recognition model, recipe sharing | — |
 | Google Play Billing (added by the billing library) | Buying tip products and verifying purchases | Tips unavailable (everything else works) |
 
-The Internet is used only for ads, payments, downloading the text recognition model and its diagnostics, and recipe sharing (browsing, uploading, downloading, reviews, reports). On-screen content and recipes are never sent except those you review and upload with Share. You can turn off the accessibility service at any time in Android Settings > Accessibility. If you turn on "shake to stop" in Settings, the app reads the motion sensor on the device only while recording, calibrating or running, and does not store it (no permission required). While running, the app reads the battery temperature, level and charging state on the device to slow down or stop before the device overheats; this is not stored or sent.
+The Internet is used only for ads, payments, downloading the text recognition model and its diagnostics, and recipe sharing (browsing, uploading, downloading, reviews, reports). On-screen content and recipes are never sent except those you upload with Share. You can turn off the accessibility service at any time in Android Settings > Accessibility. If you turn on "shake to stop" in Settings, the app reads the motion sensor on the device only while recording, calibrating or running, and does not store it (no permission required). While running, the app reads the battery temperature, level and charging state on the device to slow down or stop before the device overheats; this is not stored or sent.
 
 ## 7. Your rights
 
@@ -300,9 +300,9 @@ LCEMJR (Privacy officer: Maro Cheon) — lcemjr.apps@gmail.com
 
 ## 10. Changes
 
-This policy is effective from **2026-MM-DD**. Changes will be posted on this page with a new effective date.
+This policy is effective from **December 22, 2026**. Changes will be posted on this page with a new effective date.
 
 - 2026-11-03 First version
 - 2026-11-23 Added recipe sharing (sharing server, anonymous sign-in, reports)
 - 2026-11-24 Added reviews (stars and notes) for shared recipes
-- 2026-MM-DD Described in more detail what sharing sends (typed text, app versions, connection data), what is public, and how it is kept and deleted; corrected sentences that did not match sharing (no change in app behavior)
+- 2026-12-22 Described in more detail what sharing sends (typed text, app versions, connection data), what is public, and how it is kept and deleted; corrected sentences that did not match sharing (no change in app behavior)
