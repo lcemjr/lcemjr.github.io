@@ -69,7 +69,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 | 항목 | 언제 | 쓰는 곳 · 보관 |
 |---|---|---|
-| 화면의 UI 정보 (보이는 글자, 버튼 ID · 종류 · 위치) — 접근성 서비스 | 패널을 띄워 둔 동안에만 | 지금 화면에서 시작할 레시피 고르기, 누른 버튼을 알아보고 다시 찾기. 레시피에는 누른 버튼과 그 주변 요소만 저장 |
+| 화면의 UI 정보 (보이는 글자, 버튼 ID · 종류 · 위치) — 접근성 서비스 | 패널을 띄워 둔 동안에만 | 지금 화면에서 시작할 레시피 고르기, 누른 버튼을 알아보고 다시 찾기. 레시피에는 누른 버튼과 그 주변 요소, 화면을 알아보는 글자를 저장하고, 앱을 연 단계에는 그 앱 첫 화면의 글자도 저장 |
 | 화면 사진 (접근성 `takeScreenshot`) | 패널을 띄워 둔 동안에만 | 글자가 없는 버튼을 그림으로 찾기. 레시피에는 버튼 부분만 잘라 저장, 화면 전체는 찾은 뒤 버림 |
 | 녹화 중 화면 터치 (누른 자리 · 길게 누르기 · 밀기 · 두 손가락 동작) — 접근성 오버레이 | 녹화할 때만 (상태 표시줄 · 내비게이션 바는 덮지 않음) | 클릭 신호를 보내지 않는 앱에서도 누른 자리를 단계로 기억하고, 같은 터치를 그 앱에 그대로 전달. 레시피에는 누른 자리 · 그 자리 버튼 정보 · 버튼 사진만 저장 |
 | 실행할 앱 (설치된 앱 중 녹화 중 연 앱의 패키지 이름, 기본 홈 앱) | 녹화할 때 | 녹화 중 홈으로 가거나 다른 앱을 열면 그 단계를 기억하고, 실행 때 그 앱을 엶(녹화 때와 다른 화면이면 묻고 그 앱을 첫 화면부터 다시 엶). 레시피에만 저장 |
@@ -225,7 +225,7 @@ Browsing and previewing read public data only, without sign-in. Downloading a re
 
 | Item | When | Used for / kept |
 |---|---|---|
-| On-screen UI information (visible text, view IDs, types, positions) — accessibility service | Only while the panel is open | Choosing a recipe to start on the current screen; identifying and finding the tapped button. A recipe stores only the tapped button and its nearby elements |
+| On-screen UI information (visible text, view IDs, types, positions) — accessibility service | Only while the panel is open | Choosing a recipe to start on the current screen; identifying and finding the tapped button. A recipe stores the tapped button, its nearby elements and text used to recognize the screen; a step that opens an app also stores the text on that app's first screen |
 | Screenshots (accessibility `takeScreenshot`) | Only while the panel is open | Finding buttons that have no text. A recipe stores only the cropped button; full screenshots are discarded after matching |
 | Touches while recording (where you tap, long-press, swipe or use two fingers) — accessibility overlay | Only while recording (the status bar and navigation bar are not covered) | Remembering where you tapped even in apps that send no click signal, and passing the same touch on to that app. A recipe stores only the tapped position, the button information there and the button image |
 | Apps to open (package names of installed apps you open while recording, the default home app) | While recording | Remembering a step when you go home or open another app while recording, and opening that app when running (if it opens on a different screen, the app asks and reopens it from its first screen). Stored only in the recipe |
