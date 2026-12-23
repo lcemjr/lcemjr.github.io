@@ -4,7 +4,7 @@ permalink: /lookntap/privacy/
 ---
 
 <!--
-  초안 (2026-11-03, 관리 세션). 게시 위치: https://lcemjr.github.io/lookntap/privacy/
+  처음 초안 2026-11-03. 게시 위치: https://lcemjr.github.io/lookntap/privacy/
   틀: floating-timer release/site/floating-timer/privacy.md. 게시는 lcemjr.github.io 저장소에 복사 · push (사용자 확인 후).
   근거 (2026-11-03 출시 합친 매니페스트, 개발 세션 60b7e54): 우리 권한 POST_NOTIFICATIONS · VIBRATE + 접근성 서비스(LookService).
   광고 SDK(play-services-ads 25.4.0 · UMP 4.0.0)가 INTERNET · ACCESS_NETWORK_STATE · AD_ID · ACCESS_ADSERVICES_* · WAKE_LOCK · FOREGROUND_SERVICE(WorkManager)를 넣음.
@@ -56,10 +56,10 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 | 항목 | 언제 | 쓰는 곳 · 보관 |
 |---|---|---|
-| 올린 레시피 묶음 — 레시피 이름 · 쓰는 법(직접 쓴 글) · 단계 · 버튼과 주변 글자 · 버튼 사진 · 값 · 녹화할 때 입력한 글자 · 앱을 열었을 때 첫 화면에 보인 글자, 녹화에 나온 앱의 이름 · 패키지 · 버전, 룩앤탭 버전 · 화면 크기, 올린 때. 레시피가 부르는 다른 레시피도 함께 | `공유하기` → 확인 화면에서 글자와 사진을 보고 `올리기`를 눌렀을 때만. 전화번호 · 이메일 · 주민등록번호 · 카드 · 긴 숫자는 자동으로 가리고, 사용자가 더 가리거나 사진을 뺄 수 있음. **확인 화면에 나오지 않지만 함께 올라가는 것**: ① '앱 열기' 단계가 기억한, 앱을 열었을 때 첫 화면의 글자(자동으로 가리지도 않음) ② 40자가 넘는 글자의 뒷부분 ③ 함께 올라가는 다른 레시피의 이름. 첫 화면에 이름 · 연락처 같은 개인정보가 보이는 앱을 여는 레시피는 올리지 말 것. **직접 쓴 '쓰는 법'은 자동으로 가리지 않으니** 개인정보를 적지 말 것. 녹화 화면 사진 · 실행 기록 · 비밀번호는 보내지 않음 | 누구나 받을 수 있게 공개. 올린 사람이 지우거나 운영자가 신고로 지울 때까지 |
+| 올린 레시피 묶음 — 레시피 이름 · 쓰는 법(직접 쓴 글) · 단계 · 버튼 정보(주변 글자 · ID · 위치) · 버튼 사진 · 값과 값 이름 · 녹화할 때 입력한 글자 · 앱을 열었을 때 첫 화면에 보인 글자, 녹화에 나온 앱의 이름 · 패키지 · 버전, 룩앤탭 버전 · 화면 크기, 올린 때. 레시피가 부르는 다른 레시피도 함께 | `공유하기` → 확인 화면에서 글자와 사진을 보고 `올리기`를 눌렀을 때만. 전화번호 · 이메일 · 주민등록번호 · 카드 · 긴 숫자는 자동으로 가리고, 사용자가 더 가리거나 사진을 뺄 수 있음. 직접 쓴 '쓰는 법'도 같은 규칙으로 가림. 이름 · 주소처럼 규칙으로 알 수 없는 것은 사용자가 확인 화면에서 눌러 가려야 함. 숫자판에서 이어 누른 단계(비밀번호일 수 있음)는 사용자가 따로 켜지 않으면 보내지 않고, 가린 입력 글자는 받은 사람에게 물음. **0.2.8보다 앞선 버전**은 앱을 열었을 때 첫 화면의 글자, 40자가 넘는 글자의 뒷부분, 함께 올라가는 레시피의 이름이 확인 화면에 나오지 않고 쓰는 법과 숫자판 단계도 가리지 않으니, 업데이트한 뒤에 올릴 것. 녹화 화면 사진 · 실행 기록 · 비밀번호는 보내지 않음 | 누구나 받을 수 있게 공개. 올린 사람이 지우거나 운영자가 신고로 지울 때까지 |
 | 익명 사용자 ID (Firebase 익명 로그인 — 이름 · 이메일 · 전화번호 없음) | 처음 올리거나 · 받거나 · 후기를 쓰거나 · 신고할 때 | 내가 올린 것만 지울 수 있게. 올린 레시피 · 후기 · 신고와 함께 저장. **올린 레시피 · 후기에 붙은 ID는 공개 정보에 포함됨** (이름 등과 연결되지 않는 임의의 값) |
 | 접속 정보 (IP 주소 · 기기 종류를 나타내는 user agent) — Firebase 인증이 처리 | 익명 로그인할 때 | 보안 · 악용 방지. Google이 IP 주소를 몇 주 동안 보관 |
-| 후기 (별점 1~5 · 직접 쓴 글 300자 이내 · 쓴 때) | 받은 레시피에 `후기 쓰기`를 눌렀을 때만 | 누구나 볼 수 있게 공개 (앱 화면에는 익명 ID 앞 4자만 '사용자 abcd'로 표시). 자동으로 가리지 않으니 개인정보를 적지 말 것. 쓴 사람이 지우거나 운영자가 신고로 지울 때까지 |
+| 후기 (별점 1~5 · 직접 쓴 글 300자 이내 · 쓴 때) | 받은 레시피에 `후기 쓰기`를 눌렀을 때만 | 누구나 볼 수 있게 공개 (앱 화면에는 익명 ID 앞 4자만 '사용자 abcd'로 표시). 전화번호 · 이메일 · 긴 숫자는 자동으로 가리지만 다른 개인정보는 적지 말 것. 쓴 사람이 지우거나 운영자가 신고로 지울 때까지 |
 | 신고 (레시피 또는 후기 · 사유) | 신고할 때 | 운영자가 확인 · 삭제 판단 |
 | 받은 수 | 레시피를 받을 때 (+1, 누가 받았는지는 저장 안 함) | 목록에 표시 |
 
@@ -75,12 +75,13 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 | 실행할 앱 (설치된 앱 중 녹화 중 연 앱의 패키지 이름, 기본 홈 앱) | 녹화할 때 | 녹화 중 홈으로 가거나 다른 앱을 열면 그 단계를 기억하고, 실행 때 그 앱을 엶(녹화 때와 다른 화면이면 묻고 그 앱을 첫 화면부터 다시 엶). 레시피에만 저장 |
 | 알림창 · 빠른 설정 (녹화 중 누른 알림의 앱 · 제목, 누른 타일 글자) | 녹화 중 알림창을 열어 누를 때 | 실행 때 알림창을 열어 같은 앱 · 제목의 알림을 찾아 누름. 레시피에는 누른 알림 줄의 글자(앱 이름 · 제목 · 그 알림의 내용 · 버튼 글자)만 저장, 다른 알림 내용은 저장하지 않음 |
 | 녹화 화면 (단계마다 화면 전체 사진 · 그 화면 UI 정보) | 녹화할 때 | 저장 전 편집에서 목표 다시 고르기 · 숫자 조건 영역 고르기. **레시피를 저장하면 지움**, 녹화를 버리거나 레시피를 지우거나 저장하지 않고 7일이 지나도 지움 |
-| 레시피 (단계 · 버튼 정보 · 버튼 사진 · **녹화할 때 입력한 글자**(비밀번호 칸 제외) · 저장한 값 · 대기 시간 · 사용자가 가르친 팝업 닫기 버튼 · 견본) | 사용자가 저장할 때 | 실행. 사용자가 지울 때까지 |
-| 실행 기록 (실패한 단계의 화면 사진 · UI 정보 · 후보) | 실행이 실패했을 때 | 실패 화면에서 고치기. 고치면 지우고 최근 20개만 남김 |
+| 레시피 (단계 · 버튼 정보 · 버튼 사진 · **녹화할 때 입력한 글자**(비밀번호 칸 제외) · 저장한 값 · 대기 시간 · 사용자가 가르친 팝업 닫기 버튼 · 견본) | 녹화하는 동안과 끝낼 때 임시로, 사용자가 저장을 누르면 계속 | 실행. 임시 레시피는 7일 뒤, 저장한 레시피는 사용자가 지울 때까지 |
+| 실행 기록 (레시피 이름 · 실행한 때 · 결과 · 단계별 진행 · 쓴 값, 실패하면 그 단계의 화면 정보) | 실행이 끝날 때마다 | 무엇이 됐는지 보기 · 실패 화면에서 고치기. 고치면 화면 정보를 지움, 최근 20개만 남기고 레시피를 지우면 함께 지움 |
 | 앱 설정 · 동의 기록 | — | 앱 동작 |
 
 - **비밀번호 칸**(Android가 비밀번호로 표시한 입력 칸)의 내용은 녹화 · 저장하지 않습니다.
-- 실행할 때마다 바뀌는 입력 값은 실행 · 보정 때 화면에서 물어보고 저장하지 않습니다.
+- '실행할 때마다 묻기'로 둔 입력 글자는 화면에서 물어보고 저장하지 않습니다. 이름을 붙인 '값'(시각 · 날짜 등)은 다음 실행에 쓰려고 레시피에 저장합니다.
+- 잠금 화면에서는 아무것도 기록하지 않습니다.
 - Android가 보안 화면으로 막은 화면(은행 앱 등)은 사진을 찍을 수 없습니다.
 - 위 정보 가운데 공유하기로 올린 레시피만 2-1과 같이 공유 서버로 보냅니다.
 - 위 정보는 광고 요청에 넣지 않습니다. 광고 SDK는 앱이 화면에서 읽은 내용 · 레시피를 받지 않습니다.
@@ -101,7 +102,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 - 기기 안의 정보: 사용자가 레시피 · 기록을 지우거나, 앱을 삭제하거나, 앱 데이터를 지우면 삭제됩니다.
 - 녹화 화면 사진은 레시피를 저장하면 지우고, 저장하지 않은 녹화는 7일 뒤 지웁니다.
-- 실행 기록은 고치면 지우고 최근 20개만 남깁니다.
+- 실행 기록은 최근 20개만 남기고, 실패 화면 정보는 고치면 지웁니다.
 - 공유한 레시피 · 후기는 올린 사람이 앱의 `공유 레시피`에서 지우거나 운영자가 지울 때까지 공유 서버에 보관합니다. 이미 받은 사람의 기기에 있는 사본은 지워지지 않습니다. 레시피를 지워도 그 레시피에 달린 후기는 서버에 남을 수 있으며, 이메일로 요청하면 지웁니다.
 - 신고와 익명 사용자 ID는 운영자가 지울 때까지 보관합니다. 이메일로 삭제를 요청할 수 있습니다. 앱을 지우면 익명 ID를 잃어 앱에서 지울 수 없으니, 아래 이메일로 레시피 이름을 알려 주시면 지웁니다.
 - 그 밖에 개발자가 보관하는 개인정보는 없습니다. 광고 · 결제 정보는 Google 정책에 따라 Google이 보관합니다.
@@ -170,12 +171,13 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 ## 12. 처리방침의 변경
 
-이 처리방침은 **2026년 12월 22일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
+이 처리방침은 **2026년 12월 23일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
 
 - 2026-11-03 최초 시행
 - 2026-11-23 레시피 공유(공유 서버 · 익명 로그인 · 신고) 추가
 - 2026-11-24 공유 레시피 후기(별점 · 글) 추가
 - 2026-12-22 공유 때 보내는 정보(입력한 글자 · 앱 버전 · 접속 정보)와 공개 범위 · 보관 · 삭제 방법을 자세히 적고, 공유와 맞지 않던 문장을 고침 (앱 동작은 그대로)
+- 2026-12-23 앱 0.2.8에 맞춤: 공유 확인 화면이 보낼 글자를 모두 보여 주고 쓰는 법 · 후기도 자동으로 가림, 숫자판 단계는 보내지 않음. 녹화 중 임시 저장 · 실행 기록 · 값 저장을 자세히 적음
 
 ---
 
@@ -212,10 +214,10 @@ The app has no sign-up, feedback upload, analytics or crash reporting. From the 
 
 | Item | When | Used for / kept |
 |---|---|---|
-| The shared recipe bundle — name, how-to note you write, steps, button and surrounding text, button images, values, text you typed while recording, text visible on an app's first screen when it was opened, the name, package and version of apps in the recording, Look n Tap version, screen size and upload time. Other recipes it calls are included | Only when you tap Share, look over the text and images on the review screen, and tap Upload. Phone numbers, emails, resident registration and card numbers and long numbers are hidden automatically; you can hide more text or leave images out. **Uploaded but not shown on the review screen**: (1) text on an app's first screen, remembered by an "open app" step (not hidden automatically either), (2) the part of any text beyond 40 characters, (3) the names of other recipes included. Do not share a recipe that opens an app whose first screen shows personal information such as names or contact details. **The how-to note you write is not hidden automatically**, so do not put personal information in it. Recorded screenshots, run history and passwords are never sent | Public so anyone can download it. Kept until you delete it or the operator removes it after a report |
+| The shared recipe bundle — name, how-to note you write, steps, button information (surrounding text, view IDs, positions), button images, values and their names, text you typed while recording, text visible on an app's first screen when it was opened, the name, package and version of apps in the recording, Look n Tap version, screen size and upload time. Other recipes it calls are included | Only when you tap Share, look over the text and images on the review screen, and tap Upload. Phone numbers, emails, resident registration and card numbers and long numbers are hidden automatically; you can hide more text or leave images out. The how-to note you write is hidden by the same rules. Names, addresses and anything else the rules can't recognize must be hidden by you on the review screen. Steps tapped in a row on a number pad (possibly a password) are left out unless you turn them on, and typed text you hide is asked from the person who downloads the recipe. **Versions before 0.2.8** do not show an app's first-screen text, text beyond 40 characters or the names of included recipes on the review screen, and do not hide the how-to note or number pad steps, so update before you share. Recorded screenshots, run history and passwords are never sent | Public so anyone can download it. Kept until you delete it or the operator removes it after a report |
 | Anonymous user ID (Firebase anonymous sign-in — no name, email or phone) | When you first upload, download, review or report | Letting you delete only your own uploads. Stored with your shared recipes, reviews and reports. **The ID attached to shared recipes and reviews is part of the public data** (a random value not linked to your name) |
 | Connection data (IP address, user agent) — processed by Firebase Authentication | When signing in anonymously | Security and abuse prevention. Google keeps IP addresses for a few weeks |
-| Reviews (1–5 stars, a note you write of up to 300 characters, time) | Only when you tap Write a review on a recipe you downloaded | Public (the app shows "User abcd" — the first 4 characters of the anonymous ID). Not hidden automatically, so do not include personal information. Kept until you delete it or the operator removes it after a report |
+| Reviews (1–5 stars, a note you write of up to 300 characters, time) | Only when you tap Write a review on a recipe you downloaded | Public (the app shows "User abcd" — the first 4 characters of the anonymous ID). Phone numbers, emails and long numbers are hidden automatically, but do not include other personal information. Kept until you delete it or the operator removes it after a report |
 | Reports (recipe or review, reason) | When you report | Reviewed by the operator for removal |
 | Download count | When a recipe is downloaded (+1; who downloaded is not stored) | Shown in the list |
 
@@ -231,12 +233,13 @@ Browsing and previewing read public data only, without sign-in. Downloading a re
 | Apps to open (package names of installed apps you open while recording, the default home app) | While recording | Remembering a step when you go home or open another app while recording, and opening that app when running (if it opens on a different screen, the app asks and reopens it from its first screen). Stored only in the recipe |
 | Notification shade and quick settings (the app and title of a notification you tap while recording, the tile text) | When you open the shade and tap while recording | Opening the shade when running and tapping a notification from the same app with the same title. A recipe stores only the text of the notification you tapped (app name, title, its content and button text), not other notifications |
 | Recorded screens (a full screenshot and its UI information for each step) | While recording | Re-choosing a target or a number-condition area while editing before you save. **Deleted when you save the recipe**, and also when you discard the recording, delete the recipe, or after 7 days unsaved |
-| Recipes (steps, button information, button images, **text you typed while recording** (except password fields), saved values, waits, popup close buttons and samples you taught) | When you save | Running. Until you delete them |
-| Run history (screenshot, UI information and candidates of a failed step) | When a run fails | Fixing the step. Removed once fixed; only the most recent 20 are kept |
+| Recipes (steps, button information, button images, **text you typed while recording** (except password fields), saved values, waits, popup close buttons and samples you taught) | Temporarily while recording and when it ends; kept once you tap Save | Running. Temporary recipes for 7 days, saved recipes until you delete them |
+| Run history (recipe name, time, result, progress of each step, values used, and screen information of a failed step) | After every run | Seeing what happened and fixing a failed step. Screen information is removed once fixed; only the most recent 20 are kept, and they are deleted with the recipe |
 | App settings and consent record | — | Running the app |
 
 - Contents of **password fields** (input fields Android marks as passwords) are never recorded or stored.
-- Values that change on every run are asked on screen during the run and are not stored.
+- Text set to "ask every run" is asked on screen and not stored. Named values (such as a time or date) are saved in the recipe for the next run.
+- Nothing is recorded on the lock screen.
 - Screens protected by Android as secure (e.g. banking apps) cannot be captured.
 - Of the above, only recipes you upload with Share are sent to the sharing server, as described in 2-1.
 - None of the above is included in ad requests. The ads SDK does not receive what the app reads on screen or your recipes.
@@ -257,7 +260,7 @@ See the [Google Privacy Policy](https://policies.google.com/privacy) for how the
 
 - On-device data is deleted when you delete recipes or history, uninstall the app, or clear its data.
 - Recorded screenshots are deleted when you save the recipe; unsaved recordings are deleted after 7 days.
-- Run history is removed once fixed, and only the most recent 20 entries are kept.
+- Only the most recent 20 runs are kept, and the screen information of a failed step is removed once fixed.
 - Shared recipes and reviews are kept on the sharing server until you delete them in Shared recipes or the operator removes them. Copies already downloaded by others are not deleted. Reviews on a recipe may remain on the server after the recipe is deleted; email us and we'll delete them.
 - Reports and the anonymous user ID are kept until the operator deletes them. You can request deletion by email. If you uninstall the app you lose the anonymous ID and can't delete them in the app — email us the recipe name and we'll delete it.
 - Otherwise the developer keeps no personal data. Ad and billing data are kept by Google under Google's policies.
@@ -300,9 +303,10 @@ LCEMJR (Privacy officer: Maro Cheon) — lcemjr.apps@gmail.com
 
 ## 10. Changes
 
-This policy is effective from **December 22, 2026**. Changes will be posted on this page with a new effective date.
+This policy is effective from **December 23, 2026**. Changes will be posted on this page with a new effective date.
 
 - 2026-11-03 First version
 - 2026-11-23 Added recipe sharing (sharing server, anonymous sign-in, reports)
 - 2026-11-24 Added reviews (stars and notes) for shared recipes
 - 2026-12-22 Described in more detail what sharing sends (typed text, app versions, connection data), what is public, and how it is kept and deleted; corrected sentences that did not match sharing (no change in app behavior)
+- 2026-12-23 Updated for app version 0.2.8: the review screen shows all text that will be sent, how-to notes and reviews are also hidden automatically, and number pad steps are not sent. Described temporary saving while recording, run history and saved values in more detail
