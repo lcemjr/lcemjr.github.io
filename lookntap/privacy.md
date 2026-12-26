@@ -3,23 +3,6 @@ title: Look n Tap 개인정보처리방침 · Privacy Policy
 permalink: /lookntap/privacy/
 ---
 
-<!--
-  처음 초안 2026-11-03. 게시 위치: https://lcemjr.github.io/lookntap/privacy/
-  틀: floating-timer release/site/floating-timer/privacy.md. 게시는 lcemjr.github.io 저장소에 복사 · push (사용자 확인 후).
-  근거 (2026-11-03 출시 합친 매니페스트, 개발 세션 60b7e54): 우리 권한 POST_NOTIFICATIONS · VIBRATE + 접근성 서비스(LookService).
-  광고 SDK(play-services-ads 25.4.0 · UMP 4.0.0)가 INTERNET · ACCESS_NETWORK_STATE · AD_ID · ACCESS_ADSERVICES_* · WAKE_LOCK · FOREGROUND_SERVICE(WorkManager)를 넣음.
-  광고는 S1 아래 배너만, 빈 AdRequest(화면 내용 · 레시피 안 넘김), 후원(adFree)이면 UMP · 배너 없음 (SA10 · Q30). 결제(커피 후원 D9)는 b3bd2f4에서 들어옴 — billing 9.0.0이 com.android.vending.BILLING 추가.
-  녹화 중 터치 받기(b38cbbb · Q35) · 뒤로 · 홈 · 앱 열기(4e3a41f · Q34, queries LAUNCHER · HOME — 패키지 이름은 레시피에만, 밖으로 안 보냄) 2026-11-04 반영.
-  실행이 막혔을 때(c87254f · Q36): 팝업 규칙 · 견본은 레시피에, 배터리 온도는 읽기만 (2026-11-04 사후 점검).
-  진입 설계(1699db3 · Q42 · Q43): 알림창 · 빠른 설정 단계, 홈 위젯 찾기, 처음부터 다시 열기(CLEAR_TASK) 2026-11-04 반영.
-  확인 중 입력 막기(ae821b0 · Q44): 보정 중 터치는 막기만 하고 기록 · 전달 안 함 — 2026-11-05 반영.
-  그 밖 SDK: Play 인앱 업데이트(app-update-ktx). 자동 백업은 설정(sharedpref lookntap.xml)만 — 레시피 · 사진 · 기록은 백업 안 됨.
-  이 문서 · 앱 안 공개 문구(ui-flow S2, Q27) · Play 접근성 신고(release/play-console/accessibility.md) · 데이터 보안 양식은 항상 같은 내용이어야 한다.
-  함께 고칠 때: 인터넷 권한 · 광고 · 결제 · 의견 보내기 · 크래시 수집 · OCR(ML Kit) 출시 포함 · 공유(SH, 서버 업로드)가 들어오면
-  2절 · 4절 · 6절과 영어 같은 절에 항목 추가. 공유를 넣으면 '사용자가 미리 보고 확인한 레시피만 올림'(SH1 · SH2)을 명시.
-  시행일 2026-11-03 게시. 바꿀 때는 12절 · 영어 10절에 변경 이력 추가.
--->
-
 [한국어](#ko) · [English](#en)
 
 <a id="ko"></a>

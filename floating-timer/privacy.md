@@ -3,12 +3,6 @@ title: Floating Timer 개인정보처리방침 · Privacy Policy
 permalink: /floating-timer/privacy/
 ---
 
-<!--
-  초안 (release.md R5-1). 게시 위치: https://lcemjr.github.io/floating-timer/privacy/
-  앱 동작 · 권한 · SDK가 바뀌면 이 문서와 Play 데이터 보안 양식(R3-4)을 함께 고친다.
-  크래시 수집(Crashlytics 등)을 넣기로 하면 2절 · 4절 · 영어 2 · 4에 항목을 추가한다.
--->
-
 [한국어](#ko) · [English](#en)
 
 <a id="ko"></a>
