@@ -29,7 +29,7 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 |---|---|
 | 의견 · 문의 응대 | 기능 요청 · 버그 신고 확인, 답변 받을 이메일을 적은 경우 답변 |
 | 앱 개선 | 받은 의견과 (선택한 경우) 앱 버전 · 기기 정보로 문제 재현 · 수정 |
-| 광고 표시 | 앱 화면(S1) 하단 배너 광고 표시 (Google AdMob) |
+| 광고 | 앱 화면 하단 배너 광고 표시, 광고 분석, 사기 예방 (Google AdMob) |
 | 후원 처리 | 인앱 후원 결제 확인 및 후원자 광고 제거 (Google Play 결제) |
 
 ## 2. 처리하는 개인정보 항목
@@ -57,7 +57,7 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 
 | 서비스 | 처리하는 정보 | 개발자가 받는 것 |
 |---|---|---|
-| Google AdMob (광고) | 광고 ID, IP 주소, 기기 · 앱 정보, 광고 상호작용, 광고 동의 선택 등 | 없음 (집계 수익 보고서만) |
+| Google AdMob (광고) | 광고 ID 등 기기 식별자, IP 주소(대략적인 위치를 추정하는 데 쓰일 수 있음), 기기 · 앱 정보, 앱 · 광고 상호작용, 진단 정보(비정상 종료 · 성능), 광고 동의 선택 | 없음 (집계 수익 보고서만) |
 | Google Play 결제 (후원) | 결제 수단, 구매 기록 | 구매한 후원 상품 종류 · 구매 확인 정보 (이름 · 결제 수단은 받지 않음) |
 | Google Play 인앱 업데이트 · 리뷰 요청 | 새 버전 확인 · 내려받기, 별점 · 리뷰 창 (기기의 Play 스토어가 처리) | 없음 (Play 스토어에 공개된 리뷰만 볼 수 있음) |
 | Google 폼 · 스프레드시트 (의견 보내기) | 2-1 항목, 전송 시 Google이 수집하는 접속 정보 | 2-1 항목 |
@@ -70,14 +70,18 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 - 기기 안의 정보: 앱을 삭제하거나 앱 데이터를 지우면 함께 삭제됩니다. 기기의 Android 백업을 켜 두었다면 타이머 설정과 타이머 사진이 사용자 본인의 Google 계정 백업에 포함될 수 있으며(개발자는 볼 수 없음), 백업은 기기 설정에서 관리합니다.
 - 파기 방법: 스프레드시트의 해당 행을 복구할 수 없게 삭제합니다.
 
-## 4. 처리 위탁 및 국외 이전
+## 4. 제3자 제공 · 처리 위탁 및 국외 이전
 
-개발자는 개인정보를 제3자에게 제공하지 않습니다. 앱 운영을 위해 아래와 같이 처리를 맡기며, 이 과정에서 개인정보가 국외로 이전됩니다.
+- **의견 보내기로 받은 정보**: 개발자는 이 정보를 팔거나 제3자에게 제공하지 않습니다. 저장은 Google 폼 · 스프레드시트에 맡깁니다(처리 위탁).
+- **광고 데이터**: 앱에 들어 있는 광고 SDK를 통해 Google AdMob이 2-3의 광고 항목을 직접 수집하고, 광고 · 분석 · 사기 예방을 위해 Google 정책에 따라 처리합니다. 그래서 Google Play의 데이터 보안에는 이 데이터가 '공유됨'으로 표시됩니다. 개발자는 집계 수익 보고서만 받습니다.
+- **결제 정보**: Google Play가 직접 처리하며, 개발자는 2-3의 구매 확인 정보만 받습니다.
+
+이 과정에서 정보가 아래와 같이 국외로 이전됩니다.
 
 | 받는 자 | 이전 국가 | 이전 항목 | 목적 | 이전 일시 · 방법 | 보유 기간 |
 |---|---|---|---|---|---|
 | Google LLC (Google 폼 · 스프레드시트) | 미국 등 Google 데이터센터 소재국 | 2-1 항목 | 의견 저장 | 의견을 보낼 때 네트워크(HTTPS)로 전송 | 3절과 같음 |
-| Google LLC (AdMob) | 미국 등 | 2-3 광고 항목 | 광고 표시 · 측정 | 광고를 불러올 때 네트워크로 전송 | Google 정책에 따름 |
+| Google LLC (AdMob) | 미국 등 | 2-3 광고 항목 | 광고 · 분석 · 사기 예방 | 광고를 불러올 때 네트워크로 전송 | Google 정책에 따름 |
 | Google LLC (Google Play 결제) | 미국 등 | 2-3 결제 항목 | 결제 처리 | 결제할 때 | Google 정책에 따름 |
 
 이전을 원하지 않으시면: 의견 보내기를 사용하지 않거나 이메일 · 기기 정보를 빼고 보낼 수 있고, 광고 개인정보는 아래 5절 방법으로 제한할 수 있습니다. 결제는 Google Play를 통해서만 가능합니다.
@@ -133,12 +137,13 @@ LCEMJR(이하 "개발자")는 Floating Timer 앱(이하 "앱")을 이용하는 �
 
 ## 12. 처리방침의 변경
 
-이 처리방침은 **2026년 12월 22일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
+이 처리방침은 **2026년 12월 26일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
 
 - 2026-10-23 최초 시행
 - 2026-11-10 타이머 사진(기기 안에만 저장) · Android 백업 안내 추가
 - 2026-11-14 권한 표에 전체 화면 알림 추가
 - 2026-12-22 앱 선택 화면의 최근 사용순 정렬, 의견 보내기 세부, 인앱 업데이트 · 리뷰 요청, 나머지 권한 설명 추가 (앱 동작은 그대로)
+- 2026-12-26 의견 보내기 정보와 광고 데이터의 처리를 나누어 설명하고, 광고 데이터의 항목 · 목적을 자세히 적음 (앱 동작은 그대로)
 
 ---
 
@@ -160,7 +165,7 @@ This policy explains how LCEMJR ("the developer") handles information in the Flo
 |---|---|
 | Responding to feedback | Reviewing feature requests and bug reports; replying if you provide an email address |
 | Improving the app | Reproducing and fixing issues using your feedback and (if you choose) app version and device information |
-| Showing ads | Showing a banner ad at the bottom of the app screen (Google AdMob) |
+| Ads | Showing a banner ad at the bottom of the app screen, ad analytics and fraud prevention (Google AdMob) |
 | Processing tips | Verifying in-app tip purchases and removing ads for supporters (Google Play Billing) |
 
 ## 2. Information we process
@@ -188,7 +193,7 @@ Feedback is submitted through Google Forms and stored in the developer's Google 
 
 | Service | Information | What the developer receives |
 |---|---|---|
-| Google AdMob (ads) | Advertising ID, IP address, device and app information, ad interactions, consent choices | Nothing (aggregated revenue reports only) |
+| Google AdMob (ads) | Advertising ID and other device identifiers, IP address (may be used to estimate your general location), device and app information, app and ad interactions, diagnostic information (crashes and performance), ad consent choices | Nothing (aggregated revenue reports only) |
 | Google Play Billing (tips) | Payment method, purchase history | Which tip product was purchased and purchase verification data (no name or payment details) |
 | Google Play in-app updates and review prompts | Checking for and downloading new versions, the rating and review dialog (handled by the Play Store on your device) | Nothing (only reviews that are public on the Play Store) |
 | Google Forms / Sheets (feedback) | Items in 2-1 and connection data collected by Google | Items in 2-1 |
@@ -200,9 +205,13 @@ See the [Google Privacy Policy](https://policies.google.com/privacy) for how the
 - Feedback: kept for **1 year** from receipt, then deleted. It may be deleted earlier once handled, and immediately on request.
 - On-device data: deleted when you uninstall the app or clear its data. If Android backup is on, your timer settings and timer photos may be included in your own Google account backup (the developer cannot see it); you can manage it in your device settings.
 
-## 4. Processors and international transfers
+## 4. Third parties, processors and international transfers
 
-The developer does not sell or share your personal information with third parties. Google LLC processes data on the developer's behalf (Forms/Sheets for feedback, AdMob for ads, Play Billing for payments), which may involve transfer to the United States and other countries where Google operates data centers.
+- **Information you send through "Send feedback"**: The developer does not sell this information or share it with third parties. It is stored using Google Forms and Google Sheets, which process it on the developer's behalf.
+- **Ad data**: Through the ads SDK included in the app, Google AdMob directly collects the ad items listed in 2-3 and processes them for advertising, analytics and fraud prevention under Google's policies. This is why the Data safety section on Google Play lists this data as "shared". The developer receives only aggregated revenue reports.
+- **Payment information**: Google Play processes payments directly. The developer receives only the purchase verification data described in 2-3.
+
+These services may involve transfer of information to the United States and other countries where Google operates data centers.
 
 ## 5. Advertising ID and your choices
 
@@ -239,8 +248,9 @@ LCEMJR (Privacy officer: Maro Cheon) — lcemjr.apps@gmail.com
 
 ## 10. Changes
 
-This policy is effective from **December 22, 2026**. Changes will be posted on this page with a new effective date.
+This policy is effective from **December 26, 2026**. Changes will be posted on this page with a new effective date.
 
 - 2026-11-10: added timer photos (stored on the device only) and a note on Android backup
 - 2026-11-14: added full-screen notifications to the permissions table
 - 2026-12-22: added sorting by recent use in the app picker, feedback details, in-app updates and review prompts, and the remaining permissions (no change in app behavior)
+- 2026-12-26: described feedback information and ad data separately, with more detail on the ad data collected and its purposes (no change in app behavior)
