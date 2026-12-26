@@ -25,7 +25,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 | 녹화 | 사용자가 누른 버튼이 무엇인지 기억 (글자 · ID · 위치 · 버튼 사진 · 주변 요소), 녹화 중 화면 터치를 받아 누른 자리를 기억한 뒤 앱에 그대로 전달, 뒤로 · 홈 · 연 앱 기억, 저장 전 편집에서 목표 · 조건 영역을 다시 고를 수 있게 단계마다 화면을 잠시 남기기 |
 | 보정 · 실행 | 녹화한 버튼이 화면에 보이는지 찾아 대신 누르기, 찾지 못하면 멈추고 사용자에게 묻기 |
 | 실행 기록 | 실패한 단계를 사용자가 확인하고 고칠 수 있게 그 순간의 화면 정보를 남기기 |
-| 광고 표시 | 앱 홈 화면 하단 배너 광고 표시 (Google AdMob) |
+| 광고 | 앱 홈 화면 하단 배너 광고 표시, 광고 분석, 사기 예방 (Google AdMob) |
 | 후원 처리 | 인앱 후원 결제 확인 및 후원자 광고 제거 (Google Play 결제, 후원 기능을 제공하는 경우) |
 | 레시피 공유 | 사용자가 `공유하기`를 누르고 확인 화면을 거쳐 올린 레시피를 공유 목록에 올리고, 다른 사용자가 받아 쓰게 하기 · 신고 처리 |
 
@@ -33,7 +33,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 ### 2-1. 개발자가 받는 정보
 
-앱에는 회원가입 · 의견 전송 · 분석 · 크래시 수집 기능이 없습니다. 광고 · 결제 · 글자 인식 서비스에서는 집계 보고서와 구매 확인 정보만 받습니다(2-3).
+앱에는 회원가입 · 의견 전송 기능이 없고, 개발자는 이용 분석이나 앱 오류 정보를 따로 모으지 않습니다(광고 SDK와 글자 인식이 Google로 보내는 진단 정보는 2-3). 광고 · 결제 · 글자 인식 서비스에서는 집계 보고서와 구매 확인 정보만 받습니다(2-3).
 
 **레시피 공유를 쓸 때만** 아래 정보가 공유 서버(Google Firebase)에 저장됩니다. 공유를 쓰지 않으면 아무것도 보내지 않습니다.
 
@@ -73,8 +73,8 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 | 서비스 | 처리하는 정보 | 개발자가 받는 것 |
 |---|---|---|
-| Google AdMob (광고 · 광고 동의) | 광고 ID, IP 주소, 기기 · 앱 정보, 광고 상호작용, 광고 동의 선택 | 없음 (집계 수익 보고서만) |
-| Google ML Kit 글자 인식 (Google Play 서비스) | 기기 정보(제조사 · 모델 · OS 버전), 앱 패키지 이름 · 버전, 설치별 식별자, 성능 지표(처리 시간) — Google이 진단 · 사용 통계에 씀. **화면 사진과 읽은 글자는 보내지 않음** (기기 안에서 인식), 글자 인식 모델은 Play 서비스가 내려받음 | 없음 |
+| Google AdMob (광고 · 광고 동의) | 광고 ID 등 기기 식별자, IP 주소(대략적인 위치를 추정하는 데 쓰일 수 있음), 기기 · 앱 정보, 앱 · 광고 상호작용, 진단 정보(비정상 종료 · 성능), 광고 동의 선택 | 없음 (집계 수익 보고서만) |
+| Google ML Kit 글자 인식 (Google Play 서비스) | 기기 정보(제조사 · 모델 · OS 버전), 앱 패키지 이름 · 버전, 기기 식별자 · 설치별 식별자, 성능 지표(처리 시간), 기능 사용 기록(입력 크기 · 설정 · 오류 코드 등) — Google이 진단 · 사용 통계에 씀. **화면 사진과 읽은 글자는 보내지 않음** (기기 안에서 인식), 글자 인식 모델은 Play 서비스가 내려받음 | 없음 |
 | Google Play 결제 (후원) | 결제 수단, 구매 기록 | 구매한 후원 상품 종류 · 구매 확인 정보 (이름 · 결제 수단은 받지 않음) |
 | Google Play 인앱 업데이트 | 새 버전 확인 · 내려받기 (기기의 Play 스토어 앱이 처리) | 없음 |
 | Android 백업 (Google 계정, 사용자가 켠 경우) | **앱 설정만** — 레시피 · 사진 · 실행 기록은 백업하지 않음 | 없음 |
@@ -92,11 +92,17 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 ## 4. 제3자 제공 · 처리 위탁 및 국외 이전
 
-개발자는 개인정보를 제3자에게 제공하지 않습니다. 광고 · 결제 · 글자 인식을 위해 아래와 같이 Google이 처리하며, 이 과정에서 정보가 국외로 이전됩니다.
+- **공유한 레시피 · 후기**: 사용자가 직접 올리면 누구나 볼 수 있게 공개되고, 레시피는 다른 사용자가 받을 수 있습니다. 함께 붙는 익명 사용자 ID도 공개 정보에 포함됩니다. 개발자는 이렇게 공개되는 것 외에 공유로 받은 정보를 팔거나 제3자에게 제공하지 않습니다.
+- **공유 서버**: 공유한 레시피 · 후기 · 신고의 저장과 익명 로그인은 Google Firebase에 맡깁니다(처리 위탁).
+- **광고 데이터**: 앱에 들어 있는 광고 SDK를 통해 Google AdMob이 2-3의 광고 항목을 직접 수집하고, 광고 · 분석 · 사기 예방을 위해 Google 정책에 따라 처리합니다. 그래서 Google Play의 데이터 보안에는 이 데이터가 '공유됨'으로 표시됩니다. 개발자는 집계 수익 보고서만 받습니다.
+- **글자 인식 진단 정보**: Google ML Kit이 2-3의 글자 인식 항목을 직접 수집해 진단 · 사용 통계에 씁니다. 화면 사진과 읽은 글자는 보내지 않으며, 개발자는 이 정보를 받지 않습니다.
+- **결제 정보**: Google Play가 직접 처리하며, 개발자는 2-3의 구매 확인 정보만 받습니다.
+
+이 과정에서 정보가 아래와 같이 이전됩니다. 공유 서버 저장소는 대한민국(서울)에 있고, 나머지는 국외로 이전됩니다.
 
 | 받는 자 | 이전 국가 | 이전 항목 | 목적 | 이전 일시 · 방법 | 보유 기간 |
 |---|---|---|---|---|---|
-| Google LLC (AdMob) | 미국 등 Google 데이터센터 소재국 | 2-3 광고 항목 | 광고 표시 · 측정 · 광고 동의 | 앱 홈 화면에서 광고를 불러올 때 네트워크(HTTPS)로 전송 | Google 정책에 따름 |
+| Google LLC (AdMob) | 미국 등 Google 데이터센터 소재국 | 2-3 광고 항목 | 광고 · 분석 · 사기 예방 · 광고 동의 | 앱 홈 화면에서 광고를 불러올 때 네트워크(HTTPS)로 전송 | Google 정책에 따름 |
 | Google LLC (Google Play 결제) | 미국 등 | 2-3 결제 항목 | 결제 처리 | 결제할 때 | Google 정책에 따름 |
 | Google LLC (ML Kit) | 미국 등 | 2-3 글자 인식 항목 (화면 사진 · 글자 제외) | 진단 · 사용 통계 | 글자 인식을 쓸 때 네트워크(HTTPS)로 전송 | Google 정책에 따름 |
 | Google LLC (Firebase — 처리 위탁: 공유 서버 운영) | 대한민국(서울 리전 asia-northeast3) · 인증은 미국 | 2-1 공유 항목 | 레시피 공유 · 익명 로그인 | 올리기 · 받기 · 후기 쓰기 · 신고할 때 네트워크(HTTPS)로 전송 | 3절 |
@@ -105,7 +111,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 ## 5. 광고 ID 등 자동 수집 장치와 거부 방법
 
-- 앱은 쿠키 · 분석 도구를 쓰지 않습니다. 광고 SDK가 Android 광고 ID를 사용합니다. 글자 인식(ML Kit)은 광고 ID가 아닌 설치별 식별자를 진단용으로 씁니다.
+- 앱은 쿠키를 쓰지 않고, 개발자는 별도의 분석 도구를 쓰지 않습니다. 광고 SDK가 Android 광고 ID를 사용합니다. 글자 인식(ML Kit)은 기기 식별자 · 설치별 식별자를 진단 · 사용 통계용으로 씁니다.
 - 거부 · 제한 방법
   - Android 설정 > 개인정보 보호(또는 Google) > 광고 > **광고 ID 삭제**
   - 유럽경제지역(EEA) · 영국 등: 앱 첫 실행 시 동의 창, 이후 앱의 **설정 > 광고 개인정보 설정**에서 변경
@@ -154,13 +160,14 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 ## 12. 처리방침의 변경
 
-이 처리방침은 **2026년 12월 23일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
+이 처리방침은 **2026년 12월 26일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
 
 - 2026-11-03 최초 시행
 - 2026-11-23 레시피 공유(공유 서버 · 익명 로그인 · 신고) 추가
 - 2026-11-24 공유 레시피 후기(별점 · 글) 추가
 - 2026-12-22 공유 때 보내는 정보(입력한 글자 · 앱 버전 · 접속 정보)와 공개 범위 · 보관 · 삭제 방법을 자세히 적고, 공유와 맞지 않던 문장을 고침 (앱 동작은 그대로)
 - 2026-12-23 앱 0.2.8에 맞춤: 공유 확인 화면이 보낼 글자를 모두 보여 주고 쓰는 법 · 후기도 자동으로 가림, 숫자판 단계는 보내지 않음. 녹화 중 임시 저장 · 실행 기록 · 값 저장을 자세히 적음
+- 2026-12-26 공유한 정보, 광고 데이터, 글자 인식 진단 정보, 결제 정보의 처리를 나누어 설명하고, 광고 · 글자 인식 항목과 목적을 자세히 적음 (앱 동작은 그대로)
 
 ---
 
@@ -184,14 +191,15 @@ This policy explains how LCEMJR ("the developer") handles information in the Loo
 | Recording | Remembering which button you tapped (text, ID, position, button image, nearby elements), receiving your touches while recording to remember where you tapped and passing them on to the app, remembering Back, Home and apps you opened, and briefly keeping each step's screen so you can re-choose targets or condition areas before saving |
 | Calibrating and running | Waiting until a recorded button is visible and tapping it for you; stopping and asking you when it cannot be found |
 | Run history | Keeping the screen information of a failed step so you can review and fix it |
-| Showing ads | Showing a banner ad at the bottom of the app's home screen (Google AdMob) |
+| Ads | Showing a banner ad at the bottom of the app's home screen, ad analytics and fraud prevention (Google AdMob) |
 | Processing tips | Verifying in-app tip purchases and removing ads for supporters (Google Play Billing, where tips are offered) |
+| Recipe sharing | Listing recipes you upload with Share after the review screen, letting other users download them, and handling reports |
 
 ## 2. Information we process
 
 ### 2-1. Information the developer receives
 
-The app has no sign-up, feedback upload, analytics or crash reporting. From the ad, billing and text recognition services the developer receives only aggregated reports and purchase verification data (2-3).
+The app has no sign-up or feedback upload, and the developer does not separately collect usage analytics or crash reports (for diagnostic information the ads SDK and text recognition send to Google, see 2-3). From the ad, billing and text recognition services the developer receives only aggregated reports and purchase verification data (2-3).
 
 **Only when you use recipe sharing**, the following is stored on the sharing server (Google Firebase). Nothing is sent if you don't use sharing.
 
@@ -231,8 +239,8 @@ Browsing and previewing read public data only, without sign-in. Downloading a re
 
 | Service | Information | What the developer receives |
 |---|---|---|
-| Google AdMob (ads and ad consent) | Advertising ID, IP address, device and app information, ad interactions, consent choices | Nothing (aggregated revenue reports only) |
-| Google ML Kit text recognition (Google Play services) | Device information (manufacturer, model, OS version), app package name and version, a per-installation identifier, performance metrics (latency) — used by Google for diagnostics and usage analytics. **Screenshots and recognized text are not sent** (recognition runs on the device); the model is downloaded by Play services | Nothing |
+| Google AdMob (ads and ad consent) | Advertising ID and other device identifiers, IP address (may be used to estimate your general location), device and app information, app and ad interactions, diagnostic information (crashes and performance), ad consent choices | Nothing (aggregated revenue reports only) |
+| Google ML Kit text recognition (Google Play services) | Device information (manufacturer, model, OS version), app package name and version, device and per-installation identifiers, performance metrics (latency), feature usage records (such as input size, settings and error codes) — used by Google for diagnostics and usage analytics. **Screenshots and recognized text are not sent** (recognition runs on the device); the model is downloaded by Play services | Nothing |
 | Google Play Billing (tips) | Payment method, purchase history | Which tip product was purchased and purchase verification data (no name or payment details) |
 | Google Play in-app updates | Checking for and downloading new versions (handled by the Play Store app on your device) | Nothing |
 | Android backup (your Google account, if enabled) | **App settings only** — recipes, images and run history are not backed up | Nothing |
@@ -248,13 +256,19 @@ See the [Google Privacy Policy](https://policies.google.com/privacy) for how the
 - Reports and the anonymous user ID are kept until the operator deletes them. You can request deletion by email. If you uninstall the app you lose the anonymous ID and can't delete them in the app — email us the recipe name and we'll delete it.
 - Otherwise the developer keeps no personal data. Ad and billing data are kept by Google under Google's policies.
 
-## 4. Processors and international transfers
+## 4. Third parties, processors and international transfers
 
-The developer does not sell or share your personal information with third parties. Google LLC processes data for ads (AdMob), payments (Play Billing) and text recognition diagnostics (ML Kit), which may involve transfer to the United States and other countries where Google operates data centers. For recipe sharing, Google Firebase (as our processor) stores shared recipes, reviews and reports in Seoul, Korea (asia-northeast3); sign-in is processed in the United States. Apart from recipes you upload with Share and reviews you write, on-screen content, recipes and run history are never transferred. Android backup is stored in your own Google account and contains only the app settings in 2-3.
+- **Recipes and reviews you share**: What you upload is public. Anyone can see it, and other users can download shared recipes. The anonymous user ID attached to it is part of the public data. Beyond what is made public this way, the developer does not sell information received through sharing or share it with third parties.
+- **Sharing server**: Google Firebase stores shared recipes, reviews and reports and handles anonymous sign-in on the developer's behalf. The data is stored in Seoul, Korea (asia-northeast3); sign-in is processed in the United States.
+- **Ad data**: Through the ads SDK included in the app, Google AdMob directly collects the ad items listed in 2-3 and processes them for advertising, analytics and fraud prevention under Google's policies. This is why the Data safety section on Google Play lists this data as "shared". The developer receives only aggregated revenue reports.
+- **Text recognition diagnostics**: Google ML Kit directly collects the text recognition items listed in 2-3 for diagnostics and usage analytics. Screenshots and recognized text are not sent, and the developer does not receive this information.
+- **Payment information**: Google Play processes payments directly. The developer receives only the purchase verification data described in 2-3.
+
+These services may involve transfer of information to the United States and other countries where Google operates data centers. Apart from recipes you upload with Share and reviews you write, on-screen content, recipes and run history are never transferred. Android backup is stored in your own Google account and contains only the app settings in 2-3.
 
 ## 5. Advertising ID and your choices
 
-- The app does not use cookies or analytics tools. The ads SDK uses the Android advertising ID. Text recognition (ML Kit) uses a per-installation identifier for diagnostics, not the advertising ID.
+- The app does not use cookies, and the developer does not use separate analytics tools. The ads SDK uses the Android advertising ID. Text recognition (ML Kit) uses device and per-installation identifiers for diagnostics and usage analytics.
 - You can delete or reset it in Android Settings > Privacy (or Google) > Ads.
 - In the EEA, UK and other applicable regions, you will see a consent form on first launch and can change your choice later in **Settings > Ad privacy settings**.
 - Legal basis (EEA/UK): consent for personalized ads.
@@ -286,10 +300,11 @@ LCEMJR (Privacy officer: Maro Cheon) — lcemjr.apps@gmail.com
 
 ## 10. Changes
 
-This policy is effective from **December 23, 2026**. Changes will be posted on this page with a new effective date.
+This policy is effective from **December 26, 2026**. Changes will be posted on this page with a new effective date.
 
 - 2026-11-03 First version
 - 2026-11-23 Added recipe sharing (sharing server, anonymous sign-in, reports)
 - 2026-11-24 Added reviews (stars and notes) for shared recipes
 - 2026-12-22 Described in more detail what sharing sends (typed text, app versions, connection data), what is public, and how it is kept and deleted; corrected sentences that did not match sharing (no change in app behavior)
 - 2026-12-23 Updated for app version 0.2.8: the review screen shows all text that will be sent, how-to notes and reviews are also hidden automatically, and number pad steps are not sent. Described temporary saving while recording, run history and saved values in more detail
+- 2026-12-26 Described shared content, ad data, text recognition diagnostics and payment information separately, with more detail on the ad and text recognition data collected and its purposes (no change in app behavior)
