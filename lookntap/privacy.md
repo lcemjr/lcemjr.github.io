@@ -13,7 +13,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 **요약**
 - 앱은 회원가입이 없습니다. 앱이 화면에서 본 내용과 레시피 · 실행 기록은 **기기 밖으로 나가지 않고, 광고 · 분석에 쓰지 않습니다.** 예외는 사용자가 `공유하기`로 올린 레시피와 직접 쓴 후기뿐이며, 이것은 누구나 볼 수 있게 공개됩니다(2-1).
-- 앱은 접근성 서비스로 화면의 글자 · 버튼 정보와 화면 사진을 봅니다. 이것은 **사용자가 화면 위 조작 패널을 띄워 둔 동안에만**(녹화 · 보정 · 실행 · 시작할 레시피 고르기), 사용자가 녹화한 탭을 다시 누르기 위해서만 씁니다. 패널을 닫으면 화면을 읽지 않습니다. 녹화 중에는 화면 터치를 받아 누른 자리를 기억한 뒤 앱에 그대로 전달합니다. 녹화 뒤 확인(천천히 실행) 중에는 잘못 눌리지 않게 화면 터치를 잠시 막으며, 이 터치는 기록하지 않습니다.
+- 앱은 접근성 서비스로 화면의 글자 · 버튼 정보와 화면 사진을 봅니다. 이것은 **사용자가 화면 위 조작 패널을 띄워 둔 동안에만**(녹화 · 보정 · 실행 · 시작할 레시피 고르기 · 한 곳 반복), 사용자가 녹화한 탭을 다시 누르거나 사용자가 고른 한 곳을 정한 간격으로 반복해서 누르기 위해서만 씁니다. 패널을 닫으면 화면을 읽지 않습니다. 녹화 중에는 화면 터치를 받아 누른 자리를 기억한 뒤 앱에 그대로 전달합니다. 녹화 뒤 확인(천천히 실행) 중에는 잘못 눌리지 않게 화면 터치를 잠시 막으며, 이 터치는 기록하지 않습니다.
 - 레시피 · 버튼 사진 · 실행 기록은 **기기 안에만** 저장됩니다(공유하기로 올린 레시피는 공유 서버에도 저장). 녹화한 화면 사진은 고칠 때 쓰려고 레시피를 저장하기 전까지만 두고 지웁니다. 비밀번호 칸의 내용은 저장하지 않습니다.
 - 앱 홈 화면 아래의 배너 광고는 Google AdMob이 표시하며, 광고 ID 등은 Google이 처리합니다. 광고는 앱 화면에만 있고, 다른 앱 위에 뜨는 패널에는 없습니다.
 - 개발자는 이름 · 이메일 · 전화번호를 요구하지 않습니다. 공유를 쓰면 익명 사용자 ID와 사용자가 직접 올린 내용만 받습니다.
@@ -121,7 +121,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 | 권한 | 이유 | 거부하면 |
 |---|---|---|
-| 접근성 서비스 | 화면의 버튼을 알아보고(2-2) 녹화한 탭 · 스와이프 · 입력 · 뒤로 · 홈 · 앱 열기를 대신 하기, 녹화 중에만 화면 터치를 받아 기억하고 앱에 전달, 볼륨 키 길게 눌러 멈추기, 화면 위 조작 패널 표시. 켜기 전에 앱 안에서 무엇을 보고 어떻게 쓰는지 안내하고 동의를 받습니다 | 앱의 핵심 기능을 쓸 수 없음 |
+| 접근성 서비스 | 화면의 버튼을 알아보고(2-2) 녹화한 탭 · 스와이프 · 입력 · 뒤로 · 홈 · 앱 열기를 대신 하기, 사용자가 고른 한 곳을 정한 간격으로 반복해서 누르기, 녹화 중에만 화면 터치를 받아 기억하고 앱에 전달, 볼륨 키 길게 눌러 멈추기, 화면 위 조작 패널 표시. 켜기 전에 앱 안에서 무엇을 보고 어떻게 쓰는지 안내하고 동의를 받습니다 | 앱의 핵심 기능을 쓸 수 없음 |
 | 알림 | 실행 중 표시, 끝 · 실패 알림 | 알림이 오지 않음 (실행은 됨) |
 | 진동 | 실행 끝 · 질문 알림 진동 | — |
 | 인터넷 · 네트워크 상태 · 광고 ID (광고 SDK가 추가) | 배너 광고 · 광고 동의 · 결제 · 글자 인식 모델 · 레시피 공유 | — |
@@ -160,7 +160,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 
 ## 12. 처리방침의 변경
 
-이 처리방침은 **2026년 12월 26일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
+이 처리방침은 **2026년 12월 30일**부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 알립니다.
 
 - 2026-11-03 최초 시행
 - 2026-11-23 레시피 공유(공유 서버 · 익명 로그인 · 신고) 추가
@@ -168,6 +168,7 @@ LCEMJR(이하 "개발자")는 룩앤탭 앱(이하 "앱")을 이용하는 분의
 - 2026-12-22 공유 때 보내는 정보(입력한 글자 · 앱 버전 · 접속 정보)와 공개 범위 · 보관 · 삭제 방법을 자세히 적고, 공유와 맞지 않던 문장을 고침 (앱 동작은 그대로)
 - 2026-12-23 앱 0.2.8에 맞춤: 공유 확인 화면이 보낼 글자를 모두 보여 주고 쓰는 법 · 후기도 자동으로 가림, 숫자판 단계는 보내지 않음. 녹화 중 임시 저장 · 실행 기록 · 값 저장을 자세히 적음
 - 2026-12-26 공유한 정보, 광고 데이터, 글자 인식 진단 정보, 결제 정보의 처리를 나누어 설명하고, 광고 · 글자 인식 항목과 목적을 자세히 적음 (앱 동작은 그대로)
+- 2026-12-30 '한 곳 반복' 기능(사용자가 고른 한 곳을 정한 간격으로 누르기)을 더함. 수집하거나 보내는 정보는 바뀌지 않음
 
 ---
 
@@ -179,7 +180,7 @@ This policy explains how LCEMJR ("the developer") handles information in the Loo
 
 **Summary**
 - There is no sign-up. What the app reads on screen, your recipes and run history **never leave your device and are not used for ads or analytics.** The only exceptions are recipes you upload with Share and reviews you write, which are public (2-1).
-- The app uses an accessibility service to read on-screen text, button information and screenshots — **only while you keep the floating control panel open** (recording, calibrating, running, or choosing a recipe to start), and only to tap again the buttons you recorded. When the panel is closed, the app does not read the screen. While recording, it receives your touches to remember where you tapped and passes them on to the app. While checking a new recipe (slow replay), it briefly blocks touches so nothing is tapped by accident; these touches are not recorded.
+- The app uses an accessibility service to read on-screen text, button information and screenshots — **only while you keep the floating control panel open** (recording, calibrating, running, choosing a recipe to start, or repeating one spot), and only to tap again the buttons you recorded or to tap one spot you chose at the interval you set. When the panel is closed, the app does not read the screen. While recording, it receives your touches to remember where you tapped and passes them on to the app. While checking a new recipe (slow replay), it briefly blocks touches so nothing is tapped by accident; these touches are not recorded.
 - Recipes, button images and run history are stored **only on your device** (recipes you share are also stored on the sharing server). Recorded screenshots are kept only until you save the recipe, for fixing steps, then deleted. Password fields are never stored.
 - The banner ad at the bottom of the app's home screen is served by Google AdMob, which processes data such as the advertising ID. Ads appear only in the app's own screens, never in the floating panel over other apps.
 - The developer does not ask for your name, email or phone number. If you use sharing, the developer receives only an anonymous user ID and what you upload.
@@ -278,7 +279,7 @@ These services may involve transfer of information to the United States and othe
 
 | Permission | Why | If denied |
 |---|---|---|
-| Accessibility service | To identify buttons on screen (2-2) and perform the recorded taps, swipes, text input, back, home and app launches for you, to receive your touches only while recording and pass them on to the app, to stop on a long press of the volume key, and to show the floating control panel. Before you turn it on, the app explains in the app what it reads and how it is used and asks for your consent | Core features unavailable |
+| Accessibility service | To identify buttons on screen (2-2) and perform the recorded taps, swipes, text input, back, home and app launches for you, to tap one spot you chose repeatedly at the interval you set, to receive your touches only while recording and pass them on to the app, to stop on a long press of the volume key, and to show the floating control panel. Before you turn it on, the app explains in the app what it reads and how it is used and asks for your consent | Core features unavailable |
 | Notifications | Ongoing run status, finish and failure alerts | No alerts (runs still work) |
 | Vibration | Vibration for finish and question alerts | — |
 | Internet, network state, advertising ID (added by the ads SDK) | Banner ads, ad consent, payments, text recognition model, recipe sharing | — |
@@ -300,7 +301,7 @@ LCEMJR (Privacy officer: Maro Cheon) — lcemjr.apps@gmail.com
 
 ## 10. Changes
 
-This policy is effective from **December 26, 2026**. Changes will be posted on this page with a new effective date.
+This policy is effective from **December 30, 2026**. Changes will be posted on this page with a new effective date.
 
 - 2026-11-03 First version
 - 2026-11-23 Added recipe sharing (sharing server, anonymous sign-in, reports)
@@ -308,3 +309,4 @@ This policy is effective from **December 26, 2026**. Changes will be posted on t
 - 2026-12-22 Described in more detail what sharing sends (typed text, app versions, connection data), what is public, and how it is kept and deleted; corrected sentences that did not match sharing (no change in app behavior)
 - 2026-12-23 Updated for app version 0.2.8: the review screen shows all text that will be sent, how-to notes and reviews are also hidden automatically, and number pad steps are not sent. Described temporary saving while recording, run history and saved values in more detail
 - 2026-12-26 Described shared content, ad data, text recognition diagnostics and payment information separately, with more detail on the ad and text recognition data collected and its purposes (no change in app behavior)
+- 2026-12-30 Added the Repeat one spot feature (tapping one spot you chose at the interval you set). The information collected or sent has not changed.
